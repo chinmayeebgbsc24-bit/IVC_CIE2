@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+class_name = input("Enter your class: ")
+section = input("Enter your section: ")
+usn = input("Enter your USN: ")
+
+print("Hello")
+print("My name is", name)
+print("Class:", class_name)
+print("Section:", section)
+print("USN:", usn)
